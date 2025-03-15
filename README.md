@@ -22,13 +22,13 @@ Ce projet est une application en langage C permettant de gérer l'inventaire d'u
    ```
 2. **Compiler le programme**
    ```bash
-   gcc -o gestion_inventaire gestion_inventaire.c
+   gcc -o main main.c
    ou
-   clang -o gestion_inventaire.c gestion_inventaire
+   clang -o main.c main
    ```
 3. **Exécuter le programme**
    ```bash
-   ./gestion_inventaire
+   ./main
    ```
 
 ## Structure du Code
