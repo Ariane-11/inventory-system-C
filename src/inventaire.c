@@ -39,8 +39,7 @@ void afficherInventaire(const item_details inventaire[], int taille)
     printf("Inventaire du magasin :\n");
     for (int i = 0; i < taille; i++) 
     {
-        printf("ID: %d | Nom: %s | Prix: %.2f\n",
-            inventaire[i].id, inventaire[i].name, inventaire[i].price);
+        printf("ID: %d | Nom: %s | Prix: %.2f\n", inventaire[i].id, inventaire[i].name, inventaire[i].price);
     }
 }
 

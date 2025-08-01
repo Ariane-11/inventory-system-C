@@ -18,7 +18,7 @@ typedef struct // definition de la structure d'un produit
     float price;   // Price of the product
 } item_details;
 
-#define MAX_ITEMS 180 // definir la taille maximale de l'inventaire
+#define MAX_ITEMS 180 // definir la taille maximale de l'inventaire : Objectif le # montre le preprocesseur, de definir une variable a cette taille, cest global
 
 //Functions Declarations
 int ajouterProduit( item_details inventaire[], int taille); // Ajouter un produit à l'inventaire
